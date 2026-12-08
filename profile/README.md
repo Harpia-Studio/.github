@@ -85,5 +85,5 @@ Harpia Studio is in early active development and licensed under the **MIT Licens
 
 <div align="center">
   <br />
-  <sub>Built with Rust & Tauri · <a href="https://getharpia.dev">getharpia.dev</a></sub>
+  <sub>Built with Rust & Tauri · <a href="https://getharpia.dev">getharpia.dev</a> · A product of Joao Pster (JOAO PEDRO VIANA FREITAS LTDA)</sub>
 </div>
