@@ -71,7 +71,8 @@ Named after the **Harpy Eagle** (*Harpia harpyja*) — the largest, fiercest ape
 
 ## Projects
 
-- [**Harpia-Studio/harpia**](https://github.com/Harpia-Studio/harpia) — Main monorepo containing the Tauri v2 desktop application, Rust core crates, CLI, and React frontend.
+- [**Harpia-Studio/harpia**](https://github.com/Harpia-Studio/harpia) — Main desktop application, Rust core, CLI, and React frontend.
+- [**Harpia-Studio/website**](https://github.com/Harpia-Studio/website) — Landing page and documentation for [getharpia.dev](https://getharpia.dev).
 
 ---
 
