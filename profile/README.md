@@ -32,7 +32,7 @@
 
 Software engineering is shifting from editing one file at a time to **supervising multiple autonomous coding agents working in parallel**. Traditional editors were built around a single human cursor; Electron-based wrappers struggle under the memory and I/O load of concurrent agent sessions, terminals, and diff streams.
 
-**Harpia Studio** is an open-source, cross-platform **Agent Development Environment (ADE)** — a spiritual evolution inspired by [orca.dev](https://github.com/stablyai/orca), rebuilt from the ground up in **Rust** and **Tauri v2**.
+**Harpia Studio** is an open-source, cross-platform **Agent Development Environment (ADE)** built from the ground up in **Rust** and **Tauri v2** for a fast, ultralight native experience across macOS, Windows, and Linux.
 
 Named after the **Harpy Eagle** (*Harpia harpyja*) — the largest, fiercest apex raptor of the Americas — Harpia is engineered for speed, precision, and a minimal footprint.
 
